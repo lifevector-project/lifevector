@@ -1,4 +1,5 @@
 import flet as ft
+
 from lifevector.db.connections import Database
 
 
