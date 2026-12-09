@@ -6,5 +6,5 @@ class Role:
     name: str
     sort_order: str
     description: str | None = None
-    is_active: bool = True    
+    is_active: bool = True
     id: int | None = None
