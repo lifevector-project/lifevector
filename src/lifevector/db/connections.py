@@ -90,7 +90,7 @@ class Database:
 
                     FOREIGN KEY (parent_goal_id) REFERENCES goals(id) ON DELETE CASCADE
 
-                );                
+                );
             """
         )
 
