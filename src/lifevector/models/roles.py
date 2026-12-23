@@ -5,6 +5,6 @@ from dataclasses import dataclass
 class Role:
     name: str
     sort_order: str
-    description: str | None = None
+    description: str
     is_active: bool = True
     id: int | None = None
